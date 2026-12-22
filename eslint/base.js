@@ -46,7 +46,7 @@ export default [
   unicorn.configs.recommended,
   {
     rules: {
-      'unicorn/prevent-abbreviations': 'off',
+      'unicorn/name-replacements': 'off',
       'unicorn/filename-case': 'off',
       'unicorn/no-array-reduce': 'off',
       'unicorn/no-array-callback-reference': 'off',
